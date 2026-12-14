@@ -1,2 +1,4 @@
 # vincydoodle.github.io
-~Web~
+
+It is time for me to get my own website...
+In Kotlin!
