@@ -37,7 +37,9 @@ jobs:
         run: chmod +x gradlew
 
       - name: Build Wasm Distribution
-        run: ./gradlew :webApp:wasmJsBrowserDistribution
+        run: |
+          ./gradlew :webApp:wasmJsBrowserDistribution
+          touch ./webApp/build/dist/wasmJs/productionExecutable/.nojekyll
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
