@@ -1,4 +1,4 @@
-package dev.vincydoodle.webdoodle
+package dev.vincydoodle.waboodle
 
 import web.navigator.navigator
 

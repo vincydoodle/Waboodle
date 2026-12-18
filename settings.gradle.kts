@@ -1,4 +1,4 @@
-rootProject.name = "Webdoodle"
+rootProject.name = "Waboodle"
 
 pluginManagement {
     repositories {

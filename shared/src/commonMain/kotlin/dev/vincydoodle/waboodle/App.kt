@@ -1,4 +1,4 @@
-package dev.vincydoodle.webdoodle
+package dev.vincydoodle.waboodle
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
@@ -15,8 +15,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import org.jetbrains.compose.resources.painterResource
-import webdoodle.shared.generated.resources.Res
-import webdoodle.shared.generated.resources.compose_multiplatform
+import waboodle.shared.generated.resources.Res
+import waboodle.shared.generated.resources.compose_multiplatform
 
 @Composable
 @Preview
